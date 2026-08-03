@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:#f0f4f8;
+    color:#333;
+}
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#0f172a;
+    gap:20px;
+    flex-wrap:wrap;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo a{
+    font-size:32px;
+    font-weight:bold;
+    color:#fff;
+    text-decoration:none;
+}
+.logo a:hover{
+    /* color:#000000; */
+    text-decoration: underline;
+}
+.logo img{
+    width: 210px;
+    height: 45px;
+    /* object-fit: cover; */
+    /* border-radius: 35%; */
+}
+/* SEARCH BAR */
+.search-bar{
+    display:flex;
+    align-items:center;
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    width:40%;
+    min-width:250px;
+}
+
+.search-bar input{
+    width:100%;
+    padding:10px;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+.search-bar button{
+    padding:12px 15px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+.search-bar button:hover{
+    background:#1e3a8a;
+    transition:0.3s;
+}
+
+/* NAV LINKS */
+.nav-link{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-link a{
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.nav-link a:hover{
+    /* color:#22c55e; */
+    text-decoration: underline;
+}
+/* PREORDER LINK */
+.preorder-link{
+    position:relative;
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+    display:inline-block;
+}
+
+/* NEW BADGE */
+.new-badge{
+    position:absolute;
+    top:-10px;
+    right:-22px;
+
+    background:#2563eb;
+    color:white;
+
+    font-size:9px;
+    font-weight:bold;
+
+    padding:3px 7px;
+
+    border-radius:20px;
+
+    letter-spacing:1px;
+
+    animation:pulse 1.5s infinite;
+}
+
+/* HOVER */
+.preorder-link:hover{
+    color:#3b82f6;
+}
+
+/* ANIMATION */
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* CART */
+.cart{
+    position:relative;
+}
+
+.cart i{
+    font-size:24px;
+}
+
+.cart-count{
+    position:absolute;
+    top:-10px;
+    right:-12px;
+    background:red;
+    color:white;
+    font-size:12px;
+    padding:3px 6px;
+    border-radius:50%;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .search-bar{
+        width:100%;
+    }
+
+    .nav-link{
+        gap:15px;
+    }
+
+}
+/* PROFILE DROPDOWN */
+.profile-dropdown{
+    position:relative;
+}
+
+.profile-btn{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    color:white;
+}
+
+.profile-btn img{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #2563eb;
+}
+
+.profile-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.2;
+}
+
+.profile-text .welcome{
+    font-size:14px;
+    font-weight:600;
+}
+
+.profile-text small{
+    font-size:12px;
+    color:#cbd5e1;
+}
+
+.profile-btn i{
+    font-size:12px;
+}
+
+/* DROPDOWN */
+.dropdown-menu{
+    position:absolute;
+    top:60px;
+    right:0;
+    width:230px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    overflow:hidden;
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+    transition:0.3s;
+    z-index:1000;
+}
+
+/* SHOW MENU */
+.profile-dropdown:hover .dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.dropdown-menu a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 18px;
+    color:#0f172a !important;
+    text-decoration:none;
+    border-bottom:1px solid #e2e8f0;
+    font-size:15px !important;
+}
+
+.dropdown-menu a:last-child{
+    border-bottom:none;
+}
+
+.dropdown-menu a:hover{
+    background:#f8fafc;
+    color:#2563eb !important;
+}
+
+.dropdown-menu i{
+    width:20px;
+    text-align:center;
+}
+
+.logout-link{
+    color:#ef4444 !important;
+}
+
+.logout-link:hover{
+    background:#fef2f2 !important;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .profile-text{
+        display:none;
+    }
+
+    .dropdown-menu{
+        right:-50px;
+    }
+
+}

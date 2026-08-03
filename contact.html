@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .contact-hero{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:130px 20px 70px;
+}
+
+.contact-hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.contact-hero p{
+    max-width:700px;
+    margin:auto;
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+.contact-container{
+    width:90%;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+}
+
+.contact-form,
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact-form h2,
+.contact-info h2{
+    margin-bottom:25px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-form textarea{
+    height:180px;
+    resize:none;
+}
+
+.contact-form button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#1e40af;
+}
+
+.contact-info p{
+    margin:20px 0;
+    font-size:17px;
+}
+
+.contact-info i{
+    color:#2563eb;
+    margin-right:12px;
+    width:22px;
+}
+
+@media(max-width:900px){
+
+.contact-container{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+
+<body>
+    <section class="contact-hero">
+
+    <h1>Contact NovaStore</h1>
+
+    <p>
+        Have questions about an order, delivery or product?
+        Our support team is always ready to help.
+    </p>
+
+</section>
+
+<section class="contact-container">
+
+<div class="contact-form">
+
+<h2>Send us a Message</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</form>
+
+</div>
+
+<div class="contact-info">
+
+<h2>Contact Information</h2>
+
+<div class="info">
+
+<p><i class="fa-solid fa-location-dot"></i> Lagos, Nigeria</p>
+
+<p><i class="fa-solid fa-phone"></i> +234 800 000 0000</p>
+
+<p><i class="fa-solid fa-envelope"></i> support@novastore.com</p>
+
+<p><i class="fa-solid fa-clock"></i> Monday - Saturday (8AM - 6PM)</p>
+
+</div>
+
+</div>
+
+</section>
+</body>
+</html>

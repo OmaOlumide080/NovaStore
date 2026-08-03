@@ -1,0 +1,58 @@
+<div class="hero">
+      <div class="text">
+        <h3>
+          Welcome to <br />
+          <span>NOVASTORE</span>
+        </h3>
+        <p>Online Shopping Made Easy</p>
+        <a href="/store.html">Shop Now <i class="fa-solid fa-square-up-right"></i></a>
+      </div>
+    </div>
+
+
+    .hero{
+    background: url(/images/bg2.jpg);
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    background-color: #000000;
+}
+
+.hero .text{
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: #000000;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 2;
+}
+.text h3{
+    font-size: 37px;
+    font-weight: bold;
+}
+.text h3 span{
+    font-size: 58px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #3b82f6;
+}
+.text p{
+    font-size: 20px;
+    color: #000000;
+}
+.text a{
+    border: 1px solid black;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3b82f6;
+}
+.text a:hover{
+    background-color: #1d4ed8;
+    border: 1px solid #f1f5f9;
+    transition: 0.3s;
+}

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/dashboard.css" />
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css" />
+  </head>
+  <body>
+    <section class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="user-card">
+      <img src="/images/user.jpg" alt="">
+      <h3>Olumide</h3>
+      <!-- <p>Premium Member</p> -->
+    </div>
+
+    <nav>
+      <a href="#" class="active">
+        <i class="fa-solid fa-user"></i>
+        Profile
+      </a>
+
+      <!-- <a href="#">
+        <i class="fa-solid fa-box"></i>
+        Orders
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-truck"></i>
+        Track Package
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-heart"></i>
+        Wishlist
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-gear"></i>
+        Settings
+      </a> -->
+
+      <a href="/store.html" class="logout">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+      </a>
+    </nav>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main class="dashboard-content">
+
+    <div class="welcome-card">
+    <h1>Welcome Back, Olumide 👋</h1>
+    <p>You have 2 orders currently being processed.</p>
+</div>
+
+    <div class="stats">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-box"></i>
+        <h3>12</h3>
+        <p>Total Orders</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-truck"></i>
+        <h3>2</h3>
+        <p>In Transit</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-heart"></i>
+        <h3>7</h3>
+        <p>Wishlist Items</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-check-circle"></i>
+        <h3>10</h3>
+        <p>Delivered</p>
+    </div>
+
+</div>
+
+   <div class="account-info">
+
+    <h2>Account Information</h2>
+
+    <div class="info-grid">
+
+        <div>
+            <strong>Full Name</strong>
+            <p>Olumide Johnson</p>
+        </div>
+
+        <div>
+            <strong>Email</strong>
+            <p>olumide@email.com</p>
+        </div>
+
+        <div>
+            <strong>Phone Number</strong>
+            <p>+234 801 234 5678</p>
+        </div>
+
+        <div>
+            <strong>Member Since</strong>
+            <p>June 2026</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="orders-section">
+
+    <h2>Recent Orders</h2>
+
+    <table class="orders-table">
+
+        <tr>
+            <th>Order ID</th>
+            <th>Item</th>
+            <th>Status</th>
+            <th>Amount</th>
+        </tr>
+
+        <tr>
+            <td>#NS1023</td>
+            <td>iPhone 13 Pro</td>
+            <td><span class="pending">Processing</span></td>
+            <td>₦650,000</td>
+        </tr>
+
+        <tr>
+            <td>#NS1021</td>
+            <td>Wireless Headset</td>
+            <td><span class="transit">In Transit</span></td>
+            <td>₦18,000</td>
+        </tr>
+
+        <tr>
+            <td>#NS1018</td>
+            <td>Smart Watch</td>
+            <td><span class="delivered">Delivered</span></td>
+            <td>₦55,000</td>
+        </tr>
+
+    </table>
+
+</div>
+
+<div class="tracking-card">
+
+    <h2>Current Shipment</h2>
+
+    <div class="tracking-timeline">
+
+        <div class="step active">
+            <i class="fa-solid fa-check"></i>
+            Order Confirmed
+        </div>
+
+        <div class="step active">
+            <i class="fa-solid fa-box"></i>
+            Package Packed
+        </div>
+
+        <div class="step active">
+            <i class="fa-solid fa-truck"></i>
+            Out For Delivery
+        </div>
+
+        <div class="step">
+            <i class="fa-solid fa-house"></i>
+            Delivered
+        </div>
+
+    </div>
+
+</div>
+
+<div class="wishlist-section">
+
+    <h2>Wishlist</h2>
+
+    <div class="wishlist-items">
+
+        <div class="wish-card">
+            <img src="/images/ps5.png">
+            <h4>Gaming Controller</h4>
+        </div>
+
+        <div class="wish-card">
+            <img src="/images/smartwatch.jpg">
+            <h4>Smart Watch</h4>
+        </div>
+
+        <div class="wish-card">
+            <img src="/images/iphone13pro.png">
+            <h4>iPhone 13 Pro</h4>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="settings-card">
+
+    <h2>Quick Settings</h2>
+
+    <button>Edit Profile</button>
+    <button>Manage Addresses</button>
+    <button>Change Password</button>
+
+</div>
+  </main>
+
+</section>
+  </body>
+</html>

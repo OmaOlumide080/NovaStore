@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/product.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+</head>
+<body>
+    <!-- navbar starts here -->
+    <div class="nav">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="/index.html">
+          <img src="/images/logo2.png" alt="">
+        </a>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <input type="text" placeholder="Search products..." />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <!-- Nav Links -->
+      <div class="nav-link">
+        <a href="#">Login</a>
+        <a href="#">Signup</a>
+
+        <!-- Shopping Cart -->
+        <div class="cart">
+          <a href="#">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- navbar ends here -->
+
+  <!-- ================= PRODUCT PAGE ================= -->
+
+  <section class="product-page">
+
+    <!-- LEFT -->
+    <div class="product-gallery">
+
+      <img src="/images/hp_headphone_2.jpg" class="main-image" id="mainImage">
+
+      <div class="small-images">
+
+        <img src="/images/headphone2.webp" onclick="changeImage(this.src)">
+        <img src="/images/headphone3.webp" onclick="changeImage(this.src)">
+        <img src="/images/headphone4.webp" onclick="changeImage(this.src)">
+        <img src="/images/headphone5.webp" onclick="changeImage(this.src)">
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="product-details">
+
+      <span class="product-badge">BEST SELLER</span>
+
+      <h1>Wireless Headset</h1>
+
+      <div class="rating">
+        ★★★★☆ (4.7)
+      </div>
+
+      <div class="price">
+
+        <span class="new-price">₦18,000</span>
+
+        <span class="old-price">₦25,000</span>
+
+      </div>
+
+      <p class="description">
+
+        Experience premium sound quality with the NovaSound Wireless Headset.
+        Designed for gaming, music and everyday use, it delivers crystal-clear
+        audio, deep bass and long-lasting comfort.
+
+      </p>
+
+      <!-- FEATURES -->
+
+      <div class="features">
+
+        <h3>Key Features</h3>
+
+        <ul>
+
+          <li><i class="fa-solid fa-check"></i> Noise Cancellation</li>
+
+          <li><i class="fa-solid fa-check"></i> 40 Hours Battery Life</li>
+
+          <li><i class="fa-solid fa-check"></i> Bluetooth 5.3</li>
+
+          <li><i class="fa-solid fa-check"></i> Comfortable Ear Cushions</li>
+
+          <li><i class="fa-solid fa-check"></i> Built-in Microphone</li>
+
+        </ul>
+
+      </div>
+
+      <!-- BUTTONS -->
+
+      <div class="product-buttons">
+
+        <button class="cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Add to Cart
+        </button>
+
+        <button class="buy-btn">
+          Buy Now
+        </button>
+
+      </div>
+
+      <!-- DELIVERY -->
+
+      <div class="delivery">
+
+        <p>
+          <i class="fa-solid fa-truck"></i>
+          Fast nationwide delivery
+        </p>
+
+        <p>
+          <i class="fa-solid fa-shield"></i>
+          Secure payment guaranteed
+        </p>
+
+        <p>
+          <i class="fa-solid fa-rotate-left"></i>
+          7-day return policy
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= RELATED PRODUCTS ================= -->
+
+  <section class="related-products">
+
+    <h2>Related Products</h2>
+
+    <div class="related-grid">
+
+      <div class="related-card">
+
+        <img src="/images/watch.png">
+
+        <div class="related-info">
+
+          <h3>Smart Watch</h3>
+
+          <p>₦55,000</p>
+
+          <a href="#">View Product</a>
+
+        </div>
+
+      </div>
+
+      <div class="related-card">
+
+        <img src="/images/gaming.jpg">
+
+        <div class="related-info">
+
+          <h3>Gaming Controller</h3>
+
+          <p>₦35,000</p>
+
+          <a href="#">View Product</a>
+
+        </div>
+
+      </div>
+
+      <div class="related-card">
+
+        <img src="/images/laptop.png">
+
+        <div class="related-info">
+
+          <h3>HP EliteBook</h3>
+
+          <p>₦480,000</p>
+
+          <a href="#">View Product</a>
+
+        </div>
+
+      </div>
+
+      <div class="related-card">
+
+        <img src="/images/phones.jpg">
+
+        <div class="related-info">
+
+          <h3>iPhone 13 Pro</h3>
+
+          <p>₦650,000</p>
+
+          <a href="#">View Product</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+    <p>© 2026 NovaStore. All Rights Reserved.</p>
+  </footer>
+
+  
+  <script src="/product.js"></script>
+</body>
+</html>
